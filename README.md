@@ -1,1 +1,0 @@
-# smart_kitchen_manager
